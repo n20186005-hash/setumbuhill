@@ -21,7 +21,7 @@
 
 **Design Movement**：采用“当代旅行编辑设计”与“地景叙事摄影”的结合；页面由深蓝灰的拂晓，逐段过渡到日光中的米白与林地绿。
 
-**Core Principles**：首先以真实风景照片建立地点感，而非依赖通用旅游模板。其次，将内容按一趟清晨抵达、登坡、观景、继续探索的旅程顺序组织。第三，以清晰的事实卡与来源标识支撑非营利科普定位。第四，保留大量不规则留白和地形线条，让实用信息与阅读节奏并存。
+**Core Principles**：首先以真实风景照片建立地点感，而非依赖通用旅游模板。其次，将内容按一趟清晨抵达、登坡、观景、继续探索的旅程顺序组织。第三，以清晰的事实卡与来源标识支撑独立科普定位。第四，保留大量不规则留白和地形线条，让实用信息与阅读节奏并存。
 
 **Color Philosophy**：以拂晓靛蓝承接出发前的宁静，用雾白承托长文阅读，以苔藓绿呼应 Menoreh 山地植被，并以“日出琥珀”作为唯一高辨识度行动色。颜色不追求热带旅游广告式的饱和，而是呼应清晨湿润、克制且真实的空气感。
 
@@ -35,7 +35,7 @@
 
 **Typography System**：标题采用 `DM Serif Display`，用于带有地景感的大标题与章节名；界面与长文使用 `Plus Jakarta Sans`，印尼语和英语均保持清晰。标题采用紧凑字距、正文使用舒展行高；坐标和费用数据采用等宽 `IBM Plex Mono`。
 
-**Brand Essence**：面向希望理解而非只打卡的清晨访客，提供基于公开资料整理的 Punthuk Setumbu 双语非营利旅行信息。人格特征：沉静、严谨、在地。
+**Brand Essence**：面向希望理解而非只打卡的清晨访客，提供基于公开资料整理的 Punthuk Setumbu 双语独立旅行信息。人格特征：沉静、严谨、在地。
 
 **Brand Voice**：标题如同一位熟悉地形的同行者，避免夸张承诺；CTA 指向实际准备和核验，而非催促预订。示例：“Datang sebelum langit berubah warna.” / “Arrive before the sky changes colour.”；“Cek cuaca, lalu beri diri Anda waktu untuk berjalan.” / “Check the weather, then give yourself time to walk.”
 

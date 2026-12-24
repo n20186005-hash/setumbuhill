@@ -18,13 +18,13 @@ import {
 
 function TopicFooter({ language }: { language: Language }) {
   const t = language === "id" ? {
-    text: "Situs ini adalah proyek informasi pengunjung independen dan nirlaba, tidak berafiliasi dengan pemerintah maupun pengelola resmi mana pun.",
+    text: "Situs ini adalah proyek informasi pengunjung independen, tidak berafiliasi dengan pemerintah maupun pengelola resmi mana pun.",
     context: "Sumber lokasi dan konteks: pariwisata Jawa Tengah dan Jadesta. Informasi diperiksa 19 Oktober 2026; layanan, biaya dan akses perlu dikonfirmasi kembali.",
     rights: "Hak foto tetap pada fotografer/pemegang hak masing-masing.",
     copyright: "© 2026 Panduan Punthuk Setumbu.",
     legal: ["Kebijakan privasi", "Ketentuan penggunaan", "Pengaturan cookie"],
   } : {
-    text: "This is an independent, non-profit visitor-information project. It is not affiliated with any government body or official operator.",
+    text: "This is an independent visitor-information project. It is not affiliated with any government body or official operator.",
     context: "Location and context sources: Central Java tourism and Jadesta. Checked on 19 October 2026; services, prices and access still require confirmation.",
     rights: "Photo rights remain with the respective photographers or rights holders.",
     copyright: "© 2026 Punthuk Setumbu Field Guide.",

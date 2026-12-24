@@ -2,7 +2,7 @@
 
 Tanggal: 28 Oktober 2026 · Penulis: SEO / riset / pengembang situs (pihak ketiga, non‑profit)
 
-Ringkasan singkat: Situs diposisikan sebagai **panduan pengunjung independen & nirlaba** untuk Punthuk Setumbu (bukit umum di Kurahan, Karangrejo, Borobudur, Magelang, Jawa Tengah). Tidak ada klaim afiliasi dengan pemerintah, pengelola resmi, atau Borobudur. Seluruh konten mencantumkan sumber & tanggal periksa (19 Oktober 2026) dan secara eksplisit meminta pengunjung mengonfirmasi harga/jam/layanan di lokasi karena tidak ada harga resmi yang dapat diverifikasi.
+Ringkasan singkat: Situs diposisikan sebagai **panduan pengunjung independen** untuk Punthuk Setumbu (bukit umum di Kurahan, Karangrejo, Borobudur, Magelang, Jawa Tengah). Tidak ada klaim afiliasi dengan pemerintah, pengelola resmi, atau Borobudur. Seluruh konten mencantumkan sumber & tanggal periksa (19 Oktober 2026) dan secara eksplisit meminta pengunjung mengonfirmasi harga/jam/layanan di lokasi karena tidak ada harga resmi yang dapat diverifikasi.
 
 ---
 
@@ -17,7 +17,7 @@ Ringkasan singkat: Situs diposisikan sebagai **panduan pengunjung independen & n
 
 ## 2. Daftar Optimasi (Existing pages)
 
-- Independensi: footer semua halaman topik menyatakan secara eksplisit “proyek informasi pengunjung independen & nirlaba, tidak berafiliasi dengan pemerintah maupun pengelola resmi mana pun.”
+- Independensi: footer semua halaman topik menyatakan secara eksplisit “proyek informasi pengunjung independen, tidak berafiliasi dengan pemerintah maupun pengelola resmi mana pun.”
 - Tautan internal: beranda kini berisi bagian `#topics` yang menautkan ke **36** panduan topik; setiap topik menautkan kembali ke beranda dan ke topik terkait (`related`).
 - Variasi ejaan ditangani di halaman *sejarah* (satu halaman, bukan halaman duplikat).
 - Tidak ada ulasan/peringkat/ harga/ jam operasional yang dibuat‑buat; harga & layanan ditulis bingkai “perkiraan + konfirmasi di lokasi”.

@@ -32,7 +32,7 @@ const legalContent = {
       sections: [
         ["Pembaruan", ["Dokumen ini berlaku sejak 21 Oktober 2026."]],
         ["Penggunaan situs", ["Dengan mengakses panduan ini, Anda setuju menggunakan informasi sebagai bahan orientasi perjalanan, bukan sebagai pengganti konfirmasi langsung dari pengelola atau otoritas setempat."]],
-        ["Status independen", ["Situs ini adalah proyek informasi wisata pihak ketiga yang independen dan nirlaba. Kami tidak berafiliasi dengan pengelola Punthuk Setumbu, instansi pemerintah, atau pelaku usaha mana pun."]],
+        ["Status independen", ["Situs ini adalah proyek informasi wisata pihak ketiga yang independen. Kami tidak berafiliasi dengan pengelola Punthuk Setumbu, instansi pemerintah, atau pelaku usaha mana pun."]],
         ["Ketepatan informasi", ["Kami berupaya merujuk pada sumber terbuka yang dapat diperiksa, tetapi akses, cuaca, jadwal, biaya, dan layanan dapat berubah. Konfirmasi informasi penting langsung sebelum berangkat."]],
         ["Hak cipta dan tanggung jawab", ["Teks orisinal dan rancangan situs dilindungi oleh hak cipta. Hak atas foto tetap berada pada fotografer atau pemegang haknya. Situs disediakan sebagaimana adanya dan tidak menjamin ketersediaan, kelengkapan, maupun kecocokan untuk keputusan perjalanan tertentu."]],
       ],
@@ -72,7 +72,7 @@ const legalContent = {
       sections: [
         ["Updates", ["This document applies from 21 October 2026."]],
         ["Using this site", ["By accessing this guide, you agree to use the information as travel orientation, not as a replacement for confirmation with local operators or authorities."]],
-        ["Independent status", ["This website is an independent, non-profit third-party visitor-information project. It is not affiliated with Punthuk Setumbu management, any government body, or any business operator."]],
+        ["Independent status", ["This website is an independent third-party visitor-information project. It is not affiliated with Punthuk Setumbu management, any government body, or any business operator."]],
         ["Accuracy of information", ["We aim to reference checkable public sources, but access, weather, timings, charges and services may change. Confirm important details directly before departure."]],
         ["Copyright and liability", ["Original text and site design are protected by copyright. Rights to photographs remain with their photographers or rights holders. The site is provided as-is, without a guarantee of availability, completeness or suitability for a particular travel decision."]],
       ],
@@ -166,7 +166,7 @@ export default function LegalPage({ kind, language="id" }: { kind: LegalKind; la
       </section>
 
       <footer className="legal-footer page-container">
-        <p>{language === "id" ? "Panduan pengunjung independen dan nirlaba untuk Punthuk Setumbu." : "An independent, non-profit visitor guide to Punthuk Setumbu."}</p>
+        <p>{language === "id" ? "Panduan pengunjung independen untuk Punthuk Setumbu." : "An independent visitor guide to Punthuk Setumbu."}</p>
         <p>© 2026 {site.name}</p>
       </footer>
       {kind !== "terms" && <p className="page-container"><a href="https://developers.cloudflare.com/speed/observatory/rum-beacon/" target="_blank" rel="noopener noreferrer">{language === "id" ? "Dokumentasi Cloudflare RUM · diperiksa 21 Oktober 2026" : "Cloudflare RUM documentation · checked 21 October 2026"}</a></p>}
